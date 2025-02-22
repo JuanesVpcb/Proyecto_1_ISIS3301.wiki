@@ -8,3 +8,4 @@ En este proyecto pretendemos crear un modelo de Machine Learning que haga uso de
 
 ## Documentación
 - [[Resultados Obtenidos]]
+- [[Trabajo en Equipo]]
