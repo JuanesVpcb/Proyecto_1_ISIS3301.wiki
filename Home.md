@@ -5,3 +5,4 @@ En este proyecto pretendemos crear un modelo de Machine Learning que haga uso de
 - Maria Paula Murillo
 - Sebastián Palma
 - Juan Esteban Vásquez
+
