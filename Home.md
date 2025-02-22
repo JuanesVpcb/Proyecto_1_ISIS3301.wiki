@@ -7,4 +7,4 @@ En este proyecto pretendemos crear un modelo de Machine Learning que haga uso de
 - Juan Esteban Vásquez
 
 ## Documentación
-- [[Roles y Tareas]]
+- [[Resultados Obtenidos]]
