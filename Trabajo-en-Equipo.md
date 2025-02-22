@@ -6,8 +6,8 @@ Para la sección de trabajo en equipo, procuramos dividir el trabajo equitativam
 Como fue mencionado previamente, procuramos generar una división cuasi-equitativa en este proyecto, por lo que intentamos que cada integrante tuviese una carga de trabajo igual. Definimos que Sebastián se haría cargo de la sección de preparación y de entendimiento de los datos, mientras que Maria Paula y Juan Esteban se encargarían del canvas de trabajo y de la descripción de trabajo en equipo. Adicionalmente, consideramos que era importante que para los resultados todos aportaran, dado que era algo que requería de la perspectiva de cada integrante frente al desarrollo y resultado del mismo. 
 
 Cada estudiante tuvo una carga diaria durante una semana de aproximadamente 1 hora diaria, por lo que consideramos fue una carga adecuada para lograr realizar un proyecto de Machine Learning, y con este tiempo, pudimos realizar 3 modelos de predicción, que son el Naive Bayes, la Regresión Logística y una Máquina de Soporte Vectorial, que fueron realizadas por Sebastián, Juan Esteban y Maria Paula respectivamente. En cuanto a planteamiento, procuramos que los modelos tuvieran los mejores resultados posibles, por lo que intentamos constantemente mejorarlos hasta que arrojaran resultados muy buenos. Los roles que designamos para mejorar la menta en que trabajaríamos fueron:
-- Líder de Proyecto: 
-- Líder de Datos:
+- Líder de Proyecto: Maria Paula Murillo
+- Líder de Datos: Sebastián Palma
 - Líder de Analítica: Juan Esteban Vásquez
 
 Finalmente, en cuanto al uso dado a LLMs durante el proyecto, principalmente fueron utilizadas para investigar y para hallar los mejores modelos que pudiéramos encontrar, para solucionar problemas que habíamos encontrado, luego de no lograr solucionarlos tradicionalmente, y finalmente para corrección y revisión de algunos textos. Es decir, en general la inteligencia artificial de aprendizaje del lenguaje fue utilizada principalmente para investigación y corrección durante el proyecto.
