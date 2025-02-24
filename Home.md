@@ -10,3 +10,4 @@ En este proyecto pretendemos crear un modelo de Machine Learning que haga uso de
 - [[Resultados Obtenidos]]
 - [[Trabajo en Equipo]]
 - [[Video Resultados]]
+- [[Canvas]]
