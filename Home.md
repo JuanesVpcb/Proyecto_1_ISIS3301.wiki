@@ -11,3 +11,4 @@ En este proyecto pretendemos crear un modelo de Machine Learning que haga uso de
 - [[Trabajo en Equipo]]
 - [[Video Resultados]]
 - [[Canvas]]
+- [[Documento Etapa 2]]
