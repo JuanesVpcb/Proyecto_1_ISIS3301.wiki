@@ -109,3 +109,13 @@ La distribución del trabajo que tuvimos fue equitativa, pues consideramos que e
 **Ingeniero de Software (aplicación final):** María Paula Murillo 
 
 De esta manera intentamos asegurarnos de que el proyecto se realizara de manera adecuada y que se lograra repartir el trabajo de la manera más equitativa posible.  
+
+
+Los trabajos se dividieron de la siguiente forma:
+
+API(4 horas): Juan Vasquez
+Front(4 Horas): María Paula Murillo
+Pipeline (4 Horas): Sebastián Palma
+Video (30 minutos): Sebastián Palma
+
+El documento fue trabajado y editado por todos los integrantes del equipo
